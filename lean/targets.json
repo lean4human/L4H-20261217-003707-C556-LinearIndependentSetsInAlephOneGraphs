@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-003707-C556-LinearIndependentSetsInAlephOneGraphs",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f820ebd3a6201fdd1401fd30f7e1f96f40e75946030d1ed79b4494174b3635a4",
+      "source": {
+        "revision": "a4f24696d0958da8c0dfc76a4548dee9e52df208",
+        "path": "README.md",
+        "sha256": "5b5477aa3113f2452c01f2fece480ce58f9387105ef17dd5a6424231c242cc3e",
+        "authors": [
+          "Paul Erdős",
+          "András Hajnal",
+          "Endre Szemerédi"
+        ],
+        "locator": "Section 2, Definition 2.1 on printed page 119 and Problem 2 on printed page 120 (PDF page 4).",
+        "prior_credit": "Erdős, Hajnal and Szemerédi posed Problem 2. Their Theorem 2 gives a sublinear upper bound for the countable Specker graph, which also rules out the corresponding Specker graph on the first uncountable ordinal. Erdős restated the fixed-cardinality question in 1995."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is there a graph $G$ with $|V(G)|=\\chi(G)=\\aleph_1$ and a real constant $c>0$ such that every finite subgraph of $G$ on $n$ vertices has an independent set of size at least $cn$?",
+          "title": "A uniform linear independence bound for an aleph-one graph",
+          "value": "A positive answer would give one positive fraction of vertices guaranteed to be independent in every finite subgraph of a graph of the specified size and chromatic number."
+        },
+        "zh": {
+          "statement": "是否存在一个图 $G$ 与实常数 $c>0$，使得 $|V(G)|=\\chi(G)=\\aleph_1$，且 $G$ 的每个有 $n$ 个顶点的有限子图都含有大小至少为 $cn$ 的独立集？",
+          "title": "第一不可数基数图的有限子图能否具有统一的线性独立集下界",
+          "value": "若答案为是，则存在一个顶点数和色数均为第一不可数基数的图，其每个有限子图都能保证一个固定正比例大小的独立集。"
+        }
+      }
+    }
+  }
 }
